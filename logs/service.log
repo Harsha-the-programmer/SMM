@@ -1,0 +1,188 @@
+2026-03-12 16:14:11,597 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-12 16:14:11,726 | INFO | Scheduling config id=1 every 15 minutes
+2026-03-12 16:14:11,726 | INFO | Scheduling config 1 every 15 minutes
+2026-03-12 16:14:11,726 | INFO | Starting fetch job for config id=1 (frequency=15m)
+2026-03-12 16:14:11,726 | INFO | Starting fetch job for config id=1 (frequency=15m)
+2026-03-12 16:14:12,818 | INFO | X returned 10 tweets
+2026-03-12 16:14:14,894 | INFO | YouTube returned 41 videos
+2026-03-12 16:14:14,894 | INFO | YouTube returned 41 videos
+2026-03-12 16:14:18,353 | INFO | Checking email trigger for config 1
+2026-03-12 16:14:18,353 | INFO | Checking email trigger for config 1
+2026-03-12 16:14:18,354 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-12 16:14:18,358 | INFO | Sending report to ['madhurilatha.g@inspiredgeit.com'] with 51 posts
+2026-03-12 16:14:18,359 | INFO | Sending report to ['madhurilatha.g@inspiredgeit.com'] with 51 posts
+2026-03-12 16:14:19,770 | INFO | Fetched 51 posts
+2026-03-12 16:14:19,770 | INFO | Fetched 51 posts
+2026-03-12 16:14:19,771 | INFO | Scheduling config id=2 every 5 minutes
+2026-03-12 16:14:19,771 | INFO | Scheduling config 2 every 5 minutes
+2026-03-12 16:14:19,771 | INFO | Starting fetch job for config id=2 (frequency=5m)
+2026-03-12 16:14:19,772 | INFO | Starting fetch job for config id=2 (frequency=5m)
+2026-03-12 16:14:20,740 | INFO | X returned 0 tweets
+2026-03-12 16:14:21,269 | INFO | YouTube returned 0 videos
+2026-03-12 16:14:21,269 | INFO | YouTube returned 0 videos
+2026-03-12 16:14:21,270 | INFO | Checking email trigger for config 2
+2026-03-12 16:14:21,270 | INFO | Checking email trigger for config 2
+2026-03-12 16:14:21,270 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-12 16:14:21,272 | INFO | Fetched 0 posts
+2026-03-12 16:14:21,272 | INFO | Fetched 0 posts
+2026-03-12 16:14:21,272 | INFO | Scheduled 2 config(s).
+2026-03-12 16:14:21,273 | INFO | Scheduled 2 config(s).
+2026-03-12 16:15:27,966 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-12 16:15:28,070 | INFO | Scheduling config id=5 every 30 minutes
+2026-03-12 16:15:28,070 | INFO | Scheduling config 5 every 30 minutes
+2026-03-12 16:15:28,070 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:15:28,070 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:15:28,973 | INFO | X returned 0 tweets
+2026-03-12 16:15:30,015 | INFO | YouTube returned 0 videos
+2026-03-12 16:15:30,015 | INFO | YouTube returned 0 videos
+2026-03-12 16:15:30,015 | INFO | Checking email trigger for config 5
+2026-03-12 16:15:30,015 | INFO | Checking email trigger for config 5
+2026-03-12 16:15:30,015 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-12 16:15:30,017 | INFO | Fetched 0 posts
+2026-03-12 16:15:30,017 | INFO | Fetched 0 posts
+2026-03-12 16:15:30,017 | INFO | Scheduled 1 config(s).
+2026-03-12 16:15:30,018 | INFO | Scheduled 1 config(s).
+2026-03-12 16:45:33,943 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-12 16:45:57,125 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-12 16:45:57,143 | INFO | Loading active configs and scheduling jobs
+2026-03-12 16:45:57,288 | INFO | Scheduling config id=5 every 30 minutes
+2026-03-12 16:45:57,288 | INFO | Scheduling config 5 every 30 minutes
+2026-03-12 16:45:57,288 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:45:57,288 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:45:58,312 | INFO | X returned 0 tweets
+2026-03-12 16:45:59,475 | INFO | YouTube returned 0 videos
+2026-03-12 16:45:59,476 | INFO | YouTube returned 0 videos
+2026-03-12 16:45:59,476 | INFO | Checking email trigger for config 5
+2026-03-12 16:45:59,476 | INFO | Checking email trigger for config 5
+2026-03-12 16:45:59,477 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-12 16:45:59,482 | INFO | Fetched 0 posts
+2026-03-12 16:45:59,482 | INFO | Fetched 0 posts
+2026-03-12 16:45:59,483 | INFO | Scheduled 1 config(s).
+2026-03-12 16:45:59,483 | INFO | Scheduled 1 config(s).
+2026-03-12 16:52:20,499 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-12 16:52:20,520 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-12 16:52:20,520 | INFO | Loading active configs and scheduling jobs
+2026-03-12 16:52:20,744 | INFO | Scheduling config id=5 every 30 minutes
+2026-03-12 16:52:20,744 | INFO | Scheduling config 5 every 30 minutes
+2026-03-12 16:52:20,744 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:52:20,744 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:52:22,564 | INFO | X returned 0 tweets
+2026-03-12 16:52:24,340 | INFO | YouTube returned 0 videos
+2026-03-12 16:52:24,340 | INFO | YouTube returned 0 videos
+2026-03-12 16:52:24,340 | INFO | Checking email trigger for config 5
+2026-03-12 16:52:24,340 | INFO | Checking email trigger for config 5
+2026-03-12 16:52:24,340 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-12 16:52:24,342 | INFO | Fetched 0 posts
+2026-03-12 16:52:24,343 | INFO | Fetched 0 posts
+2026-03-12 16:52:24,343 | INFO | Scheduled 1 config(s).
+2026-03-12 16:52:24,343 | INFO | Scheduled 1 config(s).
+2026-03-12 16:54:30,362 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-12 16:54:30,381 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-12 16:54:30,382 | INFO | Loading active configs and scheduling jobs
+2026-03-12 16:54:30,512 | INFO | Scheduling config id=5 every 30 minutes
+2026-03-12 16:54:30,512 | INFO | Scheduling config 5 every 30 minutes
+2026-03-12 16:54:30,512 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:54:30,512 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 16:54:31,830 | INFO | X returned 0 tweets
+2026-03-12 16:54:33,815 | INFO | YouTube returned 0 videos
+2026-03-12 16:54:33,815 | INFO | YouTube returned 0 videos
+2026-03-12 16:54:33,815 | INFO | Checking email trigger for config 5
+2026-03-12 16:54:33,815 | INFO | Checking email trigger for config 5
+2026-03-12 16:54:33,816 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-12 16:54:33,817 | INFO | Fetched 0 posts
+2026-03-12 16:54:33,818 | INFO | Fetched 0 posts
+2026-03-12 16:54:33,818 | INFO | Scheduled 1 config(s).
+2026-03-12 16:54:33,818 | INFO | Scheduled 1 config(s).
+2026-03-12 16:59:59,322 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-12 16:59:59,349 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-12 16:59:59,350 | INFO | Loading active configs and scheduling jobs
+2026-03-12 16:59:59,516 | INFO | Scheduling config 5 every 30 minutes
+2026-03-12 16:59:59,516 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-12 17:00:02,463 | INFO | X returned 0 tweets
+2026-03-12 17:00:04,433 | INFO | YouTube returned 0 videos
+2026-03-12 17:00:04,433 | INFO | Checking email trigger for config 5
+2026-03-12 17:00:04,433 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-12 17:00:04,436 | INFO | Fetched 0 posts
+2026-03-12 17:00:04,437 | INFO | Scheduled 1 config(s).
+2026-03-13 10:15:43,204 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 10:15:43,240 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-13 10:15:43,241 | INFO | Loading active configs and scheduling jobs
+2026-03-13 10:15:43,679 | INFO | Scheduling config 5 every 30 minutes
+2026-03-13 10:15:43,679 | INFO | Starting fetch job for config id=5 (frequency=30m)
+2026-03-13 10:15:45,693 | INFO | X returned 0 tweets
+2026-03-13 10:15:47,680 | INFO | YouTube returned 0 videos
+2026-03-13 10:15:47,681 | INFO | Checking email trigger for config 5
+2026-03-13 10:15:47,681 | INFO | Emails configured: ['madhurilatha.g@inspiredgeit.com']
+2026-03-13 10:15:47,688 | INFO | Fetched 0 posts
+2026-03-13 10:15:47,688 | INFO | Scheduled 1 config(s).
+2026-03-13 10:45:45,545 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 10:46:26,043 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 10:48:23,833 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 10:48:23,839 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-13 10:48:23,839 | INFO | Loading active configs and scheduling jobs
+2026-03-13 10:48:23,855 | INFO | package: mysql.connector.plugins
+2026-03-13 10:48:23,855 | INFO | plugin_name: mysql_native_password
+2026-03-13 10:48:23,856 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-03-13 10:48:23,858 | INFO | Scheduling config 1 every 30 minutes
+2026-03-13 10:48:23,858 | INFO | Starting fetch job for config id=1 (frequency=30m)
+2026-03-13 10:52:45,769 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 10:52:45,775 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-13 10:52:45,775 | INFO | Loading active configs and scheduling jobs
+2026-03-13 10:52:45,790 | INFO | package: mysql.connector.plugins
+2026-03-13 10:52:45,790 | INFO | plugin_name: mysql_native_password
+2026-03-13 10:52:45,790 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-03-13 10:52:45,792 | INFO | Scheduling config 1 every 30 minutes
+2026-03-13 10:52:45,792 | INFO | Starting fetch job for config id=1 (frequency=30m)
+2026-03-13 10:53:41,366 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 10:53:41,371 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-13 10:53:41,371 | INFO | Loading active configs and scheduling jobs
+2026-03-13 10:53:41,379 | INFO | package: mysql.connector.plugins
+2026-03-13 10:53:41,379 | INFO | plugin_name: mysql_native_password
+2026-03-13 10:53:41,380 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-03-13 10:53:41,382 | INFO | Scheduling config 1 every 30 minutes
+2026-03-13 10:53:41,382 | INFO | Starting fetch job for config id=1 (frequency=30m)
+2026-03-13 10:53:41,390 | INFO | Twitter Query Built: ([tnelection OR TNelections2026 OR TNPolitics OR tamilnadupolitics OR tamilnadu OR Election2026 OR ECI OR SIRTN]) -is:retweet -is:reply lang:en
+2026-03-13 10:59:53,616 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 10:59:53,621 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-13 10:59:53,622 | INFO | Loading active configs and scheduling jobs
+2026-03-13 10:59:53,630 | INFO | package: mysql.connector.plugins
+2026-03-13 10:59:53,630 | INFO | plugin_name: mysql_native_password
+2026-03-13 10:59:53,630 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-03-13 10:59:53,632 | INFO | Scheduling config 1 every 30 minutes
+2026-03-13 10:59:53,632 | INFO | Starting fetch job for config id=1 (frequency=30m)
+2026-03-13 10:59:53,639 | INFO | Twitter Query Built: (tnelection OR TNelections2026 OR TNPolitics OR tamilnadupolitics OR tamilnadu OR Election2026 OR ECI OR SIRTN) -is:retweet -is:reply lang:en
+2026-03-13 10:59:54,202 | INFO | X returned 50 tweets
+2026-03-13 10:59:55,195 | INFO | YouTube returned 32 videos
+2026-03-13 10:59:55,513 | INFO | Checking email trigger for config 1
+2026-03-13 10:59:55,513 | INFO | Emails configured: ['["madhurilatha.g@inspiredgeit.com"', '"saimohetha.v@inspiredgeit.com"', '"shanawaz.md@inspiredgeit.com"]']
+2026-03-13 10:59:55,516 | INFO | Sending report to ['"saimohetha.v@inspiredgeit.com"', '"shanawaz.md@inspiredgeit.com"]', '["madhurilatha.g@inspiredgeit.com"'] with 82 posts
+2026-03-13 11:03:15,334 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-13 11:03:15,340 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-13 11:03:15,340 | INFO | Loading active configs and scheduling jobs
+2026-03-13 11:03:15,349 | INFO | package: mysql.connector.plugins
+2026-03-13 11:03:15,349 | INFO | plugin_name: mysql_native_password
+2026-03-13 11:03:15,349 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-03-13 11:03:15,351 | INFO | Scheduling config 1 every 30 minutes
+2026-03-13 11:03:15,351 | INFO | Starting fetch job for config id=1 (frequency=30m)
+2026-03-13 11:03:15,359 | INFO | Twitter Query Built: (tnelection OR TNelections2026 OR TNPolitics OR tamilnadupolitics OR tamilnadu OR Election2026 OR ECI OR SIRTN) -is:retweet -is:reply lang:en
+2026-03-13 11:03:15,997 | INFO | X returned 50 tweets
+2026-03-13 11:03:16,503 | INFO | YouTube returned 50 videos
+2026-03-13 11:03:16,814 | INFO | Checking email trigger for config 1
+2026-03-13 11:03:16,814 | INFO | Emails configured: ['["madhurilatha.g@inspiredgeit.com"', '"saimohetha.v@inspiredgeit.com"', '"shanawaz.md@inspiredgeit.com"]']
+2026-03-13 11:03:16,817 | INFO | Sending report to ['"saimohetha.v@inspiredgeit.com"', '"shanawaz.md@inspiredgeit.com"]', '["madhurilatha.g@inspiredgeit.com"'] with 113 posts
+2026-03-13 11:03:25,287 | ERROR | SMTP connection error (attempt 1): (535, b'5.7.3 Authentication unsuccessful [PN2PEPF000001B8.INDPRD01.PROD.OUTLOOK.COM 2026-03-13T05:33:25.235Z 08DE80987D21A4BC]')
+2026-03-13 11:03:38,455 | ERROR | SMTP connection error (attempt 2): (535, b'5.7.3 Authentication unsuccessful [PN2PR01CA0010.INDPRD01.PROD.OUTLOOK.COM 2026-03-13T05:33:36.314Z 08DE80996D81C0E2]')
+2026-03-13 11:03:51,455 | ERROR | SMTP connection error (attempt 3): (535, b'5.7.3 Authentication unsuccessful [PN4P287CA0124.INDP287.PROD.OUTLOOK.COM 2026-03-13T05:34:09.766Z 08DE8099921DE98E]')
+2026-03-13 11:03:51,455 | ERROR | Email sending failed after retries
+2026-03-13 11:03:51,455 | INFO | Fetched 31 posts
+2026-03-13 11:03:51,455 | INFO | Scheduled 1 config(s).
+2026-03-15 19:15:17,437 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-15 19:15:17,474 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-15 19:15:17,474 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-15 19:15:17,474 | INFO | Loading active configs and scheduling jobs
+2026-03-15 19:15:17,645 | INFO | Scheduling config 4 every 15 minutes
+2026-03-15 19:15:17,645 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-15 19:15:18,263 | INFO | YouTube returned 25 videos
+2026-03-15 19:15:18,494 | INFO | Checking email trigger for config 4
+2026-03-15 19:15:18,494 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-15 19:15:18,498 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 25 posts
