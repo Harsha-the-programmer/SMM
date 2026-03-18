@@ -186,3 +186,496 @@
 2026-03-15 19:15:18,494 | INFO | Checking email trigger for config 4
 2026-03-15 19:15:18,494 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
 2026-03-15 19:15:18,498 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 25 posts
+2026-03-17 12:23:11,815 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 12:23:11,890 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:23:11,890 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:23:11,890 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:23:12,153 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:23:12,153 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 12:27:10,830 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 12:27:10,879 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:27:10,884 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:27:10,884 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:27:10,914 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:27:10,914 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 12:30:11,589 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 12:30:11,646 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:30:11,646 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:30:11,646 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:30:11,684 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:30:11,684 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 12:32:13,249 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 12:32:13,272 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:32:13,272 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:32:13,272 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:32:13,292 | INFO | Scheduling config 1 every 15 minutes
+2026-03-17 12:32:13,292 | INFO | Starting fetch job for config id=1 (frequency=15m)
+2026-03-17 12:32:14,873 | INFO | Instagram returned 0 posts
+2026-03-17 12:32:14,873 | INFO | Checking email trigger for config 1
+2026-03-17 12:32:14,873 | INFO | Fetched 0 posts
+2026-03-17 12:32:14,873 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:32:14,873 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 12:33:30,262 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 12:33:30,271 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:33:30,275 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:33:30,275 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:33:30,296 | INFO | Scheduling config 1 every 15 minutes
+2026-03-17 12:33:30,296 | INFO | Starting fetch job for config id=1 (frequency=15m)
+2026-03-17 12:33:31,844 | INFO | Instagram returned 0 posts
+2026-03-17 12:33:31,844 | INFO | Checking email trigger for config 1
+2026-03-17 12:33:31,844 | INFO | Fetched 0 posts
+2026-03-17 12:33:31,844 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:33:31,844 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 12:33:56,813 | ERROR | Instagram fetch failed: HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=10)
+2026-03-17 12:33:56,813 | INFO | Instagram returned 0 posts
+2026-03-17 12:33:56,813 | INFO | Checking email trigger for config 4
+2026-03-17 12:33:56,813 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:33:56,821 | INFO | Fetched 0 posts
+2026-03-17 12:33:56,821 | INFO | Scheduling config 5 every 15 minutes
+2026-03-17 12:33:56,821 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 12:34:23,761 | INFO | Instagram returned 74 posts
+2026-03-17 12:34:24,184 | INFO | Checking email trigger for config 5
+2026-03-17 12:34:24,184 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:34:24,186 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 74 posts
+2026-03-17 12:41:58,601 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 12:41:58,631 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:41:58,631 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:41:58,631 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:41:58,714 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:41:58,714 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 12:42:49,204 | INFO | Instagram returned 0 posts
+2026-03-17 12:42:49,204 | INFO | Checking email trigger for config 4
+2026-03-17 12:42:49,204 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:42:49,212 | INFO | Fetched 0 posts
+2026-03-17 12:42:49,212 | INFO | Scheduling config 5 every 15 minutes
+2026-03-17 12:42:49,212 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 12:43:20,416 | INFO | Instagram returned 0 posts
+2026-03-17 12:43:20,416 | INFO | Checking email trigger for config 5
+2026-03-17 12:43:20,416 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:43:20,425 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 74 posts
+2026-03-17 12:43:23,867 | INFO | Fetched 0 posts
+2026-03-17 12:43:23,867 | INFO | Scheduling config 6 every 15 minutes
+2026-03-17 12:43:23,867 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-17 12:43:49,466 | INFO | Instagram returned 0 posts
+2026-03-17 12:43:49,467 | INFO | Checking email trigger for config 6
+2026-03-17 12:43:49,467 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:43:49,474 | INFO | Fetched 0 posts
+2026-03-17 12:43:49,474 | INFO | Scheduling config 7 every 15 minutes
+2026-03-17 12:43:49,474 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-17 12:44:08,358 | INFO | Instagram returned 0 posts
+2026-03-17 12:44:08,358 | INFO | Checking email trigger for config 7
+2026-03-17 12:44:08,358 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:44:08,358 | INFO | Fetched 0 posts
+2026-03-17 12:44:08,358 | INFO | Scheduled 4 config(s).
+2026-03-17 12:53:21,853 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 12:53:21,914 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:53:21,914 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 12:53:21,914 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:53:21,951 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:53:21,951 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 12:53:53,956 | INFO | Instagram collection completed for config 4 with 72 posts
+2026-03-17 12:53:53,956 | INFO | Instagram returned 72 posts
+2026-03-17 12:53:54,617 | INFO | Checking email trigger for config 4
+2026-03-17 12:53:54,617 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:53:54,622 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 69 posts
+2026-03-17 12:53:56,369 | INFO | Fetched 69 posts
+2026-03-17 12:53:56,369 | INFO | Scheduling config 5 every 15 minutes
+2026-03-17 12:53:56,369 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 12:54:15,683 | INFO | Instagram collection completed for config 5 with 7 posts
+2026-03-17 12:54:15,683 | INFO | Instagram returned 7 posts
+2026-03-17 12:54:15,711 | INFO | Checking email trigger for config 5
+2026-03-17 12:54:15,711 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:54:15,711 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 3 posts
+2026-03-17 12:54:17,379 | INFO | Fetched 3 posts
+2026-03-17 12:54:17,379 | INFO | Scheduling config 6 every 15 minutes
+2026-03-17 12:54:17,382 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-17 12:54:34,605 | INFO | Instagram collection completed for config 6 with 0 posts
+2026-03-17 12:54:34,605 | INFO | Instagram returned 0 posts
+2026-03-17 12:54:34,605 | INFO | Checking email trigger for config 6
+2026-03-17 12:54:34,606 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:54:34,609 | INFO | Fetched 0 posts
+2026-03-17 12:54:34,609 | INFO | Scheduling config 7 every 15 minutes
+2026-03-17 12:54:34,609 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-17 12:54:49,137 | INFO | Instagram collection completed for config 7 with 6 posts
+2026-03-17 12:54:49,137 | INFO | Instagram returned 6 posts
+2026-03-17 12:54:49,191 | INFO | Checking email trigger for config 7
+2026-03-17 12:54:49,191 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 12:54:49,196 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 6 posts
+2026-03-17 12:54:50,496 | INFO | Fetched 6 posts
+2026-03-17 12:54:50,496 | INFO | Scheduled 4 config(s).
+2026-03-17 12:59:50,502 | INFO | Loading active configs and scheduling jobs
+2026-03-17 12:59:50,519 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 12:59:50,523 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 13:00:25,036 | INFO | Instagram collection completed for config 4 with 71 posts
+2026-03-17 13:00:25,036 | INFO | Instagram returned 71 posts
+2026-03-17 13:00:25,340 | INFO | Checking email trigger for config 4
+2026-03-17 13:00:25,340 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 13:00:25,345 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 102 posts
+2026-03-17 13:00:27,801 | INFO | Fetched 33 posts
+2026-03-17 13:00:27,801 | INFO | Scheduling config 5 every 15 minutes
+2026-03-17 13:00:27,801 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 13:00:46,204 | INFO | Instagram collection completed for config 5 with 7 posts
+2026-03-17 13:00:46,204 | INFO | Instagram returned 7 posts
+2026-03-17 13:00:46,225 | INFO | Checking email trigger for config 5
+2026-03-17 13:00:46,225 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 13:00:46,228 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 4 posts
+2026-03-17 13:00:50,708 | INFO | Fetched 1 posts
+2026-03-17 13:00:50,708 | INFO | Scheduling config 6 every 15 minutes
+2026-03-17 13:00:50,708 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-17 13:01:06,754 | INFO | Instagram collection completed for config 6 with 0 posts
+2026-03-17 13:01:06,754 | INFO | Instagram returned 0 posts
+2026-03-17 13:01:06,754 | INFO | Checking email trigger for config 6
+2026-03-17 13:01:06,754 | INFO | Emails configured: ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com']
+2026-03-17 13:01:06,759 | INFO | Fetched 0 posts
+2026-03-17 13:01:06,759 | INFO | Scheduling config 7 every 15 minutes
+2026-03-17 13:01:06,759 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-17 13:01:17,375 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 13:01:18,680 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:01:18,680 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:01:18,680 | INFO | Loading active configs and scheduling jobs
+2026-03-17 13:01:18,701 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 13:06:57,724 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 13:06:59,226 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:06:59,226 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:06:59,226 | INFO | Loading active configs and scheduling jobs
+2026-03-17 13:06:59,251 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 13:06:59,260 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 13:07:30,542 | INFO | Instagram collection completed for config 4 with 73 posts
+2026-03-17 13:07:30,542 | INFO | Instagram returned 73 posts
+2026-03-17 13:09:25,257 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 13:09:26,519 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:09:26,519 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:09:26,519 | INFO | Loading active configs and scheduling jobs
+2026-03-17 13:09:26,552 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 13:09:26,561 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 13:10:06,890 | WARNING | Instagram fetch exception for 'tamilnadupolitics': HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=20)
+2026-03-17 13:10:12,916 | INFO | Instagram collection completed for config 4 with 55 posts
+2026-03-17 13:10:12,916 | INFO | Instagram returned 55 posts
+2026-03-17 13:11:27,639 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 13:11:28,949 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:11:28,949 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:11:28,949 | INFO | Loading active configs and scheduling jobs
+2026-03-17 13:11:28,977 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 13:11:28,985 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 13:12:10,998 | INFO | Instagram collection completed for config 4 with 74 posts
+2026-03-17 13:12:10,998 | INFO | Instagram returned 74 posts
+2026-03-17 13:13:27,716 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 13:13:28,920 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:13:28,920 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:13:28,920 | INFO | Loading active configs and scheduling jobs
+2026-03-17 13:13:28,945 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 13:13:28,953 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 13:14:25,128 | INFO | Instagram collection completed for config 4 with 77 posts
+2026-03-17 13:14:25,128 | INFO | Instagram returned 77 posts
+2026-03-17 13:14:25,296 | INFO | Sample post: {'platform': 'INSTAGRAM', 'posted_at': datetime.datetime(2026, 3, 17, 7, 42, 55), 'post_text': '\u0ba4\u0bbf.\u0bae\u0bc1.\u0b95. \u0b86\u0b9f\u0bcd\u0b9a\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0b9a\u0b9f\u0bcd\u0b9f\u0bae\u0bcd \u0b92\u0bb4\u0bc1\u0b99\u0bcd\u0b95\u0bc1 \u0b9a\u0bc0\u0bb0\u0bcd\u0b95\u0bc6\u0b9f\u0bcd\u0b9f\u0bc1 \u0baa\u0bc6\u0ba3\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0bbe\u0ba4\u0bc1\u0b95\u0bbe\u0baa\u0bcd\u0baa\u0bc1 \u0b87\u0bb2\u0bcd\u0bb2\u0bc8 \u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc2\u0bb1\u0bbf \u0ba4\u0bae\u0bbf\u0bb4\u0b95\u0bae\u0bcd \u0bae\u0bc1\u0bb4\u0bc1\u0bb5\u0ba4\u0bc1\u0bae\u0bcd NDA \u0b9a\u0bbe\u0bb0\u0bcd\u0baa\u0bbf\u0bb2\u0bcd \u0ba8\u0b9f\u0bc8\u0baa\u0bcd\u0baa\u0bc6\u0bb1\u0bcd\u0bb1 \u0b86\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bae\u0bcd..!\n\n#DMK | #NDAlliance | #Tamilnadu | #tnpolitics', 'post_url': 'https://www.instagram.com/reel/DV-kAg2j_ow/'}
+2026-03-17 13:14:25,297 | INFO | Keys: ['platform', 'posted_at', 'post_text', 'post_url']
+2026-03-17 13:16:09,883 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 13:16:11,117 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:16:11,117 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:16:11,117 | INFO | Loading active configs and scheduling jobs
+2026-03-17 13:16:11,142 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 13:16:11,151 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 13:17:01,567 | INFO | Instagram collection completed for config 4 with 79 posts
+2026-03-17 13:17:01,567 | INFO | Instagram returned 79 posts
+2026-03-17 13:17:01,759 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 118 posts
+2026-03-17 13:17:03,148 | INFO | Fetched 18 posts
+2026-03-17 13:17:03,148 | INFO | Scheduling config 5 every 15 minutes
+2026-03-17 13:17:03,164 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 13:17:26,599 | INFO | Instagram collection completed for config 5 with 11 posts
+2026-03-17 13:17:26,599 | INFO | Instagram returned 11 posts
+2026-03-17 13:17:26,625 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 2 posts
+2026-03-17 13:17:27,739 | INFO | Fetched 2 posts
+2026-03-17 13:17:27,739 | INFO | Scheduling config 6 every 15 minutes
+2026-03-17 13:17:27,756 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-17 13:17:49,255 | INFO | Instagram collection completed for config 6 with 0 posts
+2026-03-17 13:17:49,255 | INFO | Instagram returned 0 posts
+2026-03-17 13:17:49,255 | INFO | Fetched 0 posts
+2026-03-17 13:17:49,255 | INFO | Scheduling config 7 every 15 minutes
+2026-03-17 13:17:49,268 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-17 13:18:06,519 | INFO | Instagram collection completed for config 7 with 4 posts
+2026-03-17 13:18:06,519 | INFO | Instagram returned 4 posts
+2026-03-17 13:18:06,539 | INFO | Sending report to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 4 posts
+2026-03-17 13:18:07,998 | INFO | Fetched 4 posts
+2026-03-17 13:18:07,999 | INFO | Scheduled 4 config(s).
+2026-03-17 13:39:21,843 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-17 13:39:23,061 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:39:23,061 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-17 13:39:23,061 | INFO | Loading active configs and scheduling jobs
+2026-03-17 13:39:23,090 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 13:39:23,099 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 13:40:14,755 | INFO | Instagram collection completed for config 4 with 81 posts
+2026-03-17 13:40:14,755 | INFO | Instagram returned 81 posts
+2026-03-17 13:40:15,085 | INFO | Fetched 61 posts
+2026-03-17 13:40:15,085 | INFO | Scheduling config 5 every 15 minutes
+2026-03-17 13:40:15,098 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 13:40:41,988 | INFO | Instagram collection completed for config 5 with 12 posts
+2026-03-17 13:40:41,988 | INFO | Instagram returned 12 posts
+2026-03-17 13:40:42,014 | INFO | Fetched 1 posts
+2026-03-17 13:40:42,014 | INFO | Scheduling config 6 every 15 minutes
+2026-03-17 13:40:42,030 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-17 13:41:03,597 | INFO | Instagram collection completed for config 6 with 0 posts
+2026-03-17 13:41:03,597 | INFO | Instagram returned 0 posts
+2026-03-17 13:41:03,597 | INFO | Fetched 0 posts
+2026-03-17 13:41:03,597 | INFO | Scheduling config 7 every 15 minutes
+2026-03-17 13:41:03,613 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-17 13:41:20,899 | INFO | Instagram collection completed for config 7 with 9 posts
+2026-03-17 13:41:20,901 | INFO | Instagram returned 9 posts
+2026-03-17 13:41:20,938 | INFO | Fetched 7 posts
+2026-03-17 13:41:20,939 | INFO | Scheduled 4 config(s).
+2026-03-17 14:41:43,025 | INFO | Loading active configs and scheduling jobs
+2026-03-17 14:41:43,406 | INFO | Scheduling config 4 every 15 minutes
+2026-03-17 14:41:43,435 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 14:41:43,443 | WARNING | Instagram fetch exception for 'tnelection': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelection&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C85A950>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,449 | WARNING | Instagram fetch exception for 'tnelections2026': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelections2026&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8684D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,457 | WARNING | Instagram fetch exception for 'tnpolitics': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnpolitics&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C859910>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,464 | WARNING | Instagram fetch exception for 'tamilnadupolitics': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tamilnadupolitics&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C859950>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,472 | WARNING | Instagram fetch exception for 'tamilnadu': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tamilnadu&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C857A10>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,472 | INFO | Instagram collection completed for config 4 with 0 posts
+2026-03-17 14:41:43,472 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,472 | INFO | Fetched 0 posts
+2026-03-17 14:41:43,472 | INFO | Scheduling config 5 every 15 minutes
+2026-03-17 14:41:43,486 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 14:41:43,492 | WARNING | Instagram fetch exception for 'spokespersoneci': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=spokespersoneci&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C854B90>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,496 | WARNING | Instagram fetch exception for 'ecisveep': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=ecisveep&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C84EA90>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,500 | WARNING | Instagram fetch exception for 'tnelectionsceo': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelectionsceo&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8540D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,507 | WARNING | Instagram fetch exception for 'tnelections2026': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelections2026&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C855190>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,513 | WARNING | Instagram fetch exception for 'voterlist': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=voterlist&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C857D10>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,513 | INFO | Instagram collection completed for config 5 with 0 posts
+2026-03-17 14:41:43,513 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,513 | INFO | Fetched 0 posts
+2026-03-17 14:41:43,513 | INFO | Scheduling config 6 every 15 minutes
+2026-03-17 14:41:43,525 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-17 14:41:43,529 | WARNING | Instagram fetch exception for 'voterregistration': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=voterregistration&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C859590>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,533 | WARNING | Instagram fetch exception for 'blo': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=blo&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C859F50>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,538 | WARNING | Instagram fetch exception for 'pollingbooth': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=pollingbooth&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C869D90>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,543 | WARNING | Instagram fetch exception for 'votercomplaint': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=votercomplaint&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C84C990>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,547 | WARNING | Instagram fetch exception for 'voterissues': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=voterissues&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C859B10>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,547 | INFO | Instagram collection completed for config 6 with 0 posts
+2026-03-17 14:41:43,547 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,547 | INFO | Fetched 0 posts
+2026-03-17 14:41:43,547 | INFO | Scheduling config 7 every 15 minutes
+2026-03-17 14:41:43,559 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-17 14:41:43,563 | WARNING | Instagram fetch exception for 'duplicatevoters': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=duplicatevoters&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C858D10>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,569 | WARNING | Instagram fetch exception for 'cashforvotes': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=cashforvotes&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C868850>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,573 | WARNING | Instagram fetch exception for 'votebuying': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=votebuying&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8562D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,578 | WARNING | Instagram fetch exception for 'electionbribe': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=electionbribe&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C855790>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,582 | WARNING | Instagram fetch exception for 'freebies': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=freebies&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C84DB50>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,584 | INFO | Instagram collection completed for config 7 with 0 posts
+2026-03-17 14:41:43,584 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,584 | INFO | Fetched 0 posts
+2026-03-17 14:41:43,584 | INFO | Scheduled 4 config(s).
+2026-03-17 14:41:43,610 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 14:41:43,614 | WARNING | Instagram fetch exception for 'tnelection': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelection&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C854310>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,620 | WARNING | Instagram fetch exception for 'tnelections2026': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelections2026&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C854A10>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,624 | WARNING | Instagram fetch exception for 'tnpolitics': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnpolitics&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C856B90>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,628 | WARNING | Instagram fetch exception for 'tamilnadupolitics': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tamilnadupolitics&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C869810>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,630 | WARNING | Instagram fetch exception for 'tamilnadu': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tamilnadu&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C859650>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,632 | INFO | Instagram collection completed for config 4 with 0 posts
+2026-03-17 14:41:43,632 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,632 | INFO | Fetched 0 posts
+2026-03-17 14:41:43,642 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-17 14:41:43,647 | WARNING | Instagram fetch exception for 'spokespersoneci': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=spokespersoneci&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C843450>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,652 | WARNING | Instagram fetch exception for 'ecisveep': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=ecisveep&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C84D410>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,656 | WARNING | Instagram fetch exception for 'tnelectionsceo': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelectionsceo&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8551D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,658 | WARNING | Instagram fetch exception for 'tnelections2026': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=tnelections2026&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C854A10>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,663 | WARNING | Instagram fetch exception for 'voterlist': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=voterlist&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8628D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,663 | INFO | Instagram collection completed for config 5 with 0 posts
+2026-03-17 14:41:43,664 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,664 | INFO | Fetched 0 posts
+2026-03-17 14:41:43,674 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-17 14:41:43,678 | WARNING | Instagram fetch exception for 'voterregistration': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=voterregistration&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8662D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,683 | WARNING | Instagram fetch exception for 'blo': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=blo&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C841550>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,688 | WARNING | Instagram fetch exception for 'pollingbooth': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=pollingbooth&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8580D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,692 | WARNING | Instagram fetch exception for 'votercomplaint': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=votercomplaint&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C854F90>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,693 | WARNING | Instagram fetch exception for 'voterissues': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=voterissues&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C856390>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,693 | INFO | Instagram collection completed for config 6 with 0 posts
+2026-03-17 14:41:43,693 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,697 | INFO | Fetched 0 posts
+2026-03-17 14:41:43,708 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-17 14:41:43,713 | WARNING | Instagram fetch exception for 'duplicatevoters': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=duplicatevoters&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C84D2D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,718 | WARNING | Instagram fetch exception for 'cashforvotes': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=cashforvotes&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C8684D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,721 | WARNING | Instagram fetch exception for 'votebuying': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=votebuying&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C843090>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,727 | WARNING | Instagram fetch exception for 'electionbribe': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=electionbribe&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C863090>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,731 | WARNING | Instagram fetch exception for 'freebies': HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/ig_hashtag_search?user_id=17841428400596880&q=freebies&access_token=EAADdYjZCC2D4BQZCNGspWSj7lVzxYIkI2PlgEiUWGt2rgaFMY2FUKmD8kv8CfaIPiwOm6h5oUANIxybZAtVfauCrIzrwShuIZChN4KZBntfrRyK40yjyB9ZAzYw1qBgGuhnOgoyVIz0e2ZAz51qRZCUoFOcmAXNHcqam8nX98GddwE8BRHqBSA1PVMf35tKKrU3ZC (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002656C84E590>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-17 14:41:43,731 | INFO | Instagram collection completed for config 7 with 0 posts
+2026-03-17 14:41:43,731 | INFO | Instagram returned 0 posts
+2026-03-17 14:41:43,733 | INFO | Fetched 0 posts
+2026-03-17 15:56:46,805 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-17 15:57:25,552 | INFO | Instagram collection completed for config 4 with 69 posts
+2026-03-17 15:57:25,556 | INFO | Instagram returned 69 posts
+2026-03-17 15:57:25,618 | INFO | Fetched 69 posts
+2026-03-17 15:57:25,622 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-18 12:21:25,949 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-18 12:21:43,953 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:21:43,957 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:21:43,957 | INFO | Loading active configs and scheduling jobs
+2026-03-18 12:21:44,294 | INFO | Scheduling config 4 every 15 minutes
+2026-03-18 12:21:44,312 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-18 12:22:20,120 | INFO | Instagram collection completed for config 4 with 73 posts
+2026-03-18 12:22:20,120 | INFO | Instagram returned 73 posts
+2026-03-18 12:22:20,626 | INFO | Fetched 68 posts
+2026-03-18 12:22:20,630 | INFO | Scheduling config 5 every 15 minutes
+2026-03-18 12:22:20,659 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-18 12:22:46,642 | INFO | Instagram collection completed for config 5 with 9 posts
+2026-03-18 12:22:46,642 | INFO | Instagram returned 9 posts
+2026-03-18 12:22:46,684 | INFO | Fetched 4 posts
+2026-03-18 12:22:46,684 | INFO | Scheduling config 6 every 15 minutes
+2026-03-18 12:22:46,701 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-18 12:23:07,072 | INFO | Instagram collection completed for config 6 with 1 posts
+2026-03-18 12:23:07,072 | INFO | Instagram returned 1 posts
+2026-03-18 12:23:07,081 | INFO | Fetched 1 posts
+2026-03-18 12:23:07,085 | INFO | Scheduling config 7 every 15 minutes
+2026-03-18 12:23:07,097 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-18 12:23:23,841 | INFO | Instagram collection completed for config 7 with 2 posts
+2026-03-18 12:23:23,841 | INFO | Instagram returned 2 posts
+2026-03-18 12:23:23,860 | INFO | Fetched 2 posts
+2026-03-18 12:23:23,860 | INFO | Scheduled 4 config(s).
+2026-03-18 12:24:58,151 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-18 12:24:59,563 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:24:59,563 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:24:59,563 | INFO | Loading active configs and scheduling jobs
+2026-03-18 12:24:59,592 | INFO | Scheduling config 4 every 15 minutes
+2026-03-18 12:24:59,600 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-18 12:25:38,556 | INFO | Instagram collection completed for config 4 with 74 posts
+2026-03-18 12:25:38,556 | INFO | Instagram returned 74 posts
+2026-03-18 12:25:38,828 | INFO | Fetched 67 posts
+2026-03-18 12:25:38,828 | INFO | Scheduling config 5 every 15 minutes
+2026-03-18 12:25:38,841 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-18 12:26:12,443 | INFO | Instagram collection completed for config 5 with 10 posts
+2026-03-18 12:26:12,443 | INFO | Instagram returned 10 posts
+2026-03-18 12:26:12,475 | INFO | Fetched 3 posts
+2026-03-18 12:26:12,475 | INFO | Scheduling config 6 every 15 minutes
+2026-03-18 12:26:12,482 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-18 12:26:31,461 | INFO | Instagram collection completed for config 6 with 3 posts
+2026-03-18 12:26:31,461 | INFO | Instagram returned 3 posts
+2026-03-18 12:26:31,474 | INFO | Fetched 2 posts
+2026-03-18 12:26:31,474 | INFO | Scheduling config 7 every 15 minutes
+2026-03-18 12:26:31,488 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-18 12:26:45,034 | INFO | Instagram collection completed for config 7 with 2 posts
+2026-03-18 12:26:45,034 | INFO | Instagram returned 2 posts
+2026-03-18 12:26:45,042 | INFO | Fetched 2 posts
+2026-03-18 12:26:45,042 | INFO | Scheduled 4 config(s).
+2026-03-18 12:31:45,051 | INFO | Loading active configs and scheduling jobs
+2026-03-18 12:31:45,141 | INFO | Scheduling config 4 every 15 minutes
+2026-03-18 12:31:45,162 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-18 12:32:25,160 | INFO | Instagram collection completed for config 4 with 80 posts
+2026-03-18 12:32:25,160 | INFO | Instagram returned 80 posts
+2026-03-18 12:32:25,388 | INFO | Fetched 34 posts
+2026-03-18 12:32:25,388 | INFO | Scheduling config 5 every 15 minutes
+2026-03-18 12:32:25,413 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-18 12:32:53,297 | INFO | Instagram collection completed for config 5 with 9 posts
+2026-03-18 12:32:53,297 | INFO | Instagram returned 9 posts
+2026-03-18 12:32:53,311 | INFO | Fetched 0 posts
+2026-03-18 12:32:53,311 | INFO | Scheduling config 6 every 15 minutes
+2026-03-18 12:32:53,329 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-18 12:33:10,699 | INFO | Instagram collection completed for config 6 with 3 posts
+2026-03-18 12:33:10,700 | INFO | Instagram returned 3 posts
+2026-03-18 12:33:10,708 | INFO | Fetched 0 posts
+2026-03-18 12:33:10,708 | INFO | Scheduling config 7 every 15 minutes
+2026-03-18 12:33:10,727 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-18 12:33:29,005 | INFO | Instagram collection completed for config 7 with 1 posts
+2026-03-18 12:33:29,005 | INFO | Instagram returned 1 posts
+2026-03-18 12:33:29,007 | INFO | Fetched 0 posts
+2026-03-18 12:33:29,007 | INFO | Scheduled 4 config(s).
+2026-03-18 12:33:29,049 | INFO | Sending grouped report (frequency=15) to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 108 posts
+2026-03-18 12:35:27,103 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-18 12:35:29,064 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:35:29,064 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:35:29,064 | INFO | Loading active configs and scheduling jobs
+2026-03-18 12:35:29,109 | INFO | Scheduling config 4 every 15 minutes
+2026-03-18 12:35:29,118 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-18 12:36:08,122 | INFO | Instagram collection completed for config 4 with 82 posts
+2026-03-18 12:36:08,123 | INFO | Instagram returned 82 posts
+2026-03-18 12:36:08,467 | INFO | Fetched 28 posts
+2026-03-18 12:36:08,468 | INFO | Scheduling config 5 every 15 minutes
+2026-03-18 12:36:08,489 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-18 12:36:38,196 | INFO | Instagram collection completed for config 5 with 8 posts
+2026-03-18 12:36:38,196 | INFO | Instagram returned 8 posts
+2026-03-18 12:36:38,208 | INFO | Fetched 0 posts
+2026-03-18 12:36:38,209 | INFO | Scheduling config 6 every 15 minutes
+2026-03-18 12:36:38,227 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-18 12:36:53,933 | INFO | Instagram collection completed for config 6 with 3 posts
+2026-03-18 12:36:53,933 | INFO | Instagram returned 3 posts
+2026-03-18 12:36:53,941 | INFO | Fetched 0 posts
+2026-03-18 12:36:53,941 | INFO | Scheduling config 7 every 15 minutes
+2026-03-18 12:36:53,960 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-18 12:37:09,375 | INFO | Instagram collection completed for config 7 with 1 posts
+2026-03-18 12:37:09,375 | INFO | Instagram returned 1 posts
+2026-03-18 12:37:09,381 | INFO | Fetched 0 posts
+2026-03-18 12:37:09,381 | INFO | Scheduled 4 config(s).
+2026-03-18 12:37:09,422 | INFO | Sending grouped report (frequency=15) to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 136 posts
+2026-03-18 12:43:24,241 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-18 12:43:26,521 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:43:26,521 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:43:26,521 | INFO | Loading active configs and scheduling jobs
+2026-03-18 12:43:26,562 | INFO | Scheduling config 4 every 15 minutes
+2026-03-18 12:43:26,570 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-18 12:43:27,459 | INFO | X returned 24 tweets
+2026-03-18 12:43:28,343 | INFO | YouTube returned 4 videos
+2026-03-18 12:44:03,181 | INFO | Instagram collection completed for config 4 with 86 posts
+2026-03-18 12:44:03,181 | INFO | Instagram returned 86 posts
+2026-03-18 12:44:03,358 | INFO | Fetched 61 posts
+2026-03-18 12:44:03,359 | INFO | Scheduling config 5 every 15 minutes
+2026-03-18 12:44:03,377 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-18 12:44:03,909 | INFO | X returned 0 tweets
+2026-03-18 12:44:04,406 | INFO | YouTube returned 1 videos
+2026-03-18 12:44:31,038 | INFO | Instagram collection completed for config 5 with 13 posts
+2026-03-18 12:44:31,039 | INFO | Instagram returned 13 posts
+2026-03-18 12:44:31,058 | INFO | Fetched 1 posts
+2026-03-18 12:44:31,060 | INFO | Scheduling config 6 every 15 minutes
+2026-03-18 12:44:31,077 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-18 12:44:31,575 | INFO | X returned 0 tweets
+2026-03-18 12:44:32,000 | INFO | YouTube returned 1 videos
+2026-03-18 12:44:51,077 | INFO | Instagram collection completed for config 6 with 3 posts
+2026-03-18 12:44:51,077 | INFO | Instagram returned 3 posts
+2026-03-18 12:44:51,088 | INFO | Fetched 1 posts
+2026-03-18 12:44:51,088 | INFO | Scheduling config 7 every 15 minutes
+2026-03-18 12:44:51,107 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-18 12:44:51,826 | INFO | X returned 1 tweets
+2026-03-18 12:44:52,581 | INFO | YouTube returned 5 videos
+2026-03-18 12:45:07,709 | INFO | Instagram collection completed for config 7 with 3 posts
+2026-03-18 12:45:07,709 | INFO | Instagram returned 3 posts
+2026-03-18 12:45:07,721 | INFO | Fetched 8 posts
+2026-03-18 12:45:07,721 | INFO | Scheduled 4 config(s).
+2026-03-18 12:45:07,746 | INFO | Sending grouped report (frequency=15) to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 133 posts
+2026-03-18 12:46:58,493 | INFO | file_cache is only supported with oauth2client<4.0.0
+2026-03-18 12:47:00,268 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:47:00,268 | INFO | Starting Social Media Monitoring Scheduler
+2026-03-18 12:47:00,268 | INFO | Loading active configs and scheduling jobs
+2026-03-18 12:47:00,306 | INFO | Scheduling config 4 every 15 minutes
+2026-03-18 12:47:00,310 | INFO | Starting fetch job for config id=4 (frequency=15m)
+2026-03-18 12:47:00,886 | INFO | X returned 0 tweets
+2026-03-18 12:47:01,639 | INFO | YouTube returned 50 videos
+2026-03-18 12:47:32,799 | INFO | Instagram collection completed for config 4 with 88 posts
+2026-03-18 12:47:32,799 | INFO | Instagram returned 88 posts
+2026-03-18 12:47:32,912 | INFO | Fetched 74 posts
+2026-03-18 12:47:32,912 | INFO | Scheduling config 5 every 15 minutes
+2026-03-18 12:47:32,932 | INFO | Starting fetch job for config id=5 (frequency=15m)
+2026-03-18 12:47:33,530 | INFO | X returned 3 tweets
+2026-03-18 12:47:33,931 | INFO | YouTube returned 0 videos
+2026-03-18 12:48:08,418 | INFO | Instagram collection completed for config 5 with 12 posts
+2026-03-18 12:48:08,418 | INFO | Instagram returned 12 posts
+2026-03-18 12:48:08,435 | INFO | Fetched 0 posts
+2026-03-18 12:48:08,437 | INFO | Scheduling config 6 every 15 minutes
+2026-03-18 12:48:08,450 | INFO | Starting fetch job for config id=6 (frequency=15m)
+2026-03-18 12:48:09,116 | INFO | X returned 0 tweets
+2026-03-18 12:48:09,551 | INFO | YouTube returned 2 videos
+2026-03-18 12:48:24,257 | INFO | Instagram collection completed for config 6 with 3 posts
+2026-03-18 12:48:24,257 | INFO | Instagram returned 3 posts
+2026-03-18 12:48:24,270 | INFO | Fetched 1 posts
+2026-03-18 12:48:24,270 | INFO | Scheduling config 7 every 15 minutes
+2026-03-18 12:48:24,287 | INFO | Starting fetch job for config id=7 (frequency=15m)
+2026-03-18 12:48:24,836 | INFO | X returned 0 tweets
+2026-03-18 12:48:25,261 | INFO | YouTube returned 1 videos
+2026-03-18 12:48:41,943 | INFO | Instagram collection completed for config 7 with 3 posts
+2026-03-18 12:48:41,943 | INFO | Instagram returned 3 posts
+2026-03-18 12:48:41,950 | INFO | Fetched 0 posts
+2026-03-18 12:48:41,950 | INFO | Scheduled 4 config(s).
+2026-03-18 12:48:41,970 | INFO | Sending X report for config 4 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 24 posts
+2026-03-18 12:48:43,431 | INFO | Sending YOUTUBE report for config 4 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 54 posts
+2026-03-18 12:48:44,607 | INFO | Sending INSTAGRAM report for config 4 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 85 posts
+2026-03-18 12:48:45,784 | INFO | Sending YOUTUBE report for config 5 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 1 posts
+2026-03-18 12:48:46,893 | INFO | Sending YOUTUBE report for config 6 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 2 posts
+2026-03-18 12:48:48,287 | INFO | Sending X report for config 7 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 1 posts
+2026-03-18 12:48:49,583 | INFO | Sending YOUTUBE report for config 7 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 5 posts
+2026-03-18 12:48:50,585 | INFO | Sending INSTAGRAM report for config 7 to ['harshatheprogrammer@gmail.com', 'madhurilatha.g@inspiredgeit.com'] with 2 posts
